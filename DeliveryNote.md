@@ -1,0 +1,12 @@
+# Đơn hàng
+Các thao tác tại đây tương tự như với phần hoá đơn.
+- Thêm đơn: nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/998e839d-a47f-4dd7-a2d6-b2b30f568b7e" />, điền đầy đủ thông tin và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để lưu lại.
+- Sửa đơn: hiện chưa có cách tìm đơn trực tiếp khác ngoài tìm theo thời gian. Chọn thời gian tại tab **Đơn nhập/xuất** và nhấn nút <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/bbc267a7-83c0-45b3-b3b3-47da83c232ee" /> để liệt kê các hoá đơn trong thời điểm này. Nhấp chuột vào hàng có hoá đơn cần chỉnh sửa, tuỳ chỉnh thông tin và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để lưu.
+- Xoá đơn: lặp lại các thao tác tìm đơn, nhấp chuột vào hàng có hoá đơn cần xoá, nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/7de5c230-fd51-487f-960a-c709e6835646" /> để xoá.
+- Khôi phục đơn: vào menu **Công cụ** > **Thùng rác** > **Đơn nhập/xuất**, tìm hàng có đơn cần khôi phục và nhấn **Khôi phục**.
+# Kho hàng
+Tab **Kho hàng** sẽ liệt kê toàn bộ vật phẩm trong kho, số lượng và tổng tiền qua các đơn nhập/xuất của nó. Để quản lý kho, mở menu **Công cụ** > **Quản lý tài nguyên** > **Hàng hoá**. Chỉnh sửa tại đây hơi khác với chỉnh sửa hoá đơn.
+- Thêm vật phẩm: nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/998e839d-a47f-4dd7-a2d6-b2b30f568b7e" />, bảng sẽ xuất hiện một hàng mới tên _Vật phẩm mới_ và đơn vị của nó. Nhấp đúp chuột trực tiếp vào ô để sửa và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để hoàn tất.
+- Sửa vật phẩm: chỉ cần nhấp đúp chuột vào hàng cần chỉnh để chỉnh sửa và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để hoàn tất.
+- Xoá vật phẩm: nhấp chuột vào hàng có vật phẩm cần xoá và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/7de5c230-fd51-487f-960a-c709e6835646" /> để xoá.
+- Khôi phục vật phẩm: vào menu **Công cụ** > **Thùng rác** > **Hàng hoá**, tìm hàng có vật phẩm cần khôi phục và nhấn **Khôi phục**.
