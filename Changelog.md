@@ -1,5 +1,3 @@
-# Nhật ký thay đổi
-
 ## 2.0.0 - 17/8/2025
 - Nâng cấp thư viện đồ hoạ, cho giao diện mượt mà hiện đại hơn.
 - Ngừng hỗ trợ cho Windows 8.1 trở xuống, tương thích tốt hơn với Windows 10/11.
