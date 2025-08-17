@@ -4,3 +4,4 @@ Mọi thao tác tại đây giống như chỉnh sửa vật phẩm và bảng d
 - Thêm đơn: nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/998e839d-a47f-4dd7-a2d6-b2b30f568b7e" />, bảng sẽ xuất hiện một hàng mới chưa rõ. Nhấp đúp chuột trực tiếp vào ô để sửa và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để hoàn tất.
 - Sửa đơn: chỉ cần nhấp đúp chuột vào hàng cần chỉnh để chỉnh sửa và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/69a03cef-5577-46b5-a3fe-935aedbb4e3f" /> để hoàn tất.
 - Xoá đơn: nhấp chuột vào hàng có đơn cần xoá và nhấn <img width="26" height="28" alt="image" src="https://github.com/user-attachments/assets/7de5c230-fd51-487f-960a-c709e6835646" /> để xoá.
+- Tìm đơn: thao tác tương tự như tìm đơn nhập/xuất. Tổng thu, tổng chi và còn lại sẽ hiện ở thanh trạng thái ở phía dưới.
